@@ -1,5 +1,9 @@
 # Digital Speedometer
 
+![Digital Speedometer hardware setup](assets/digital-speedometer-hardware.jpg)
+
+*Hardware setup shown in the project report.*
+
 An Embedded Systems Lab group project built around the LPC1768 microcontroller. The firmware lets a user choose a stepper motor speed from a keypad, displays the selected speed on a 16×2 LCD, and lights warning LEDs at higher selected speeds.
 
 > The displayed RPM is the commanded speed preset. This implementation does not use a separate sensor to measure actual shaft speed.
@@ -64,14 +68,5 @@ The delay values are in `Digital_Speedometer_LPC1768.c`. They may need calibrati
 3. Add `Digital_Speedometer_LPC1768.c` to the project and build for the LPC1768.
 4. Flash the resulting firmware to the board using its supported debugger/programmer.
 5. Confirm the board’s physical connector mapping matches the pin table above.
-
-## Team
-
-This was completed as a group project by:
-
-- Adarsh Singh
-- Keshav Krishna Singh
-- Naman Kaushik
-- Ayush Singh - primary implementation of the Embedded C code
 
 
